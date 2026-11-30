@@ -8,7 +8,263 @@
   ],
   [
     {
-      "main_html": "<!DOCTYPE html> <html lang=\"pt-BR\"> <head>   <meta charset=\"UTF-8\">   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">   <title>Manu Bahtidão | A Rainha do Tecnomelody</title>   <style>     * {       margin: 0;       padding: 0;       box-sizing: border-box;       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;     }      body {       background-color: #0d0216;       color: #ffffff;       line-height: 1.6;     }      /* Cabeçalho e Navegação */     header {       background: linear-gradient(90deg, #1b032e, #3a065c);       padding: 20px 5%;       display: flex;       justify-content: space-between;       align-items: center;       border-bottom: 2px solid #ff007f;       position: sticky;       top: 0;       z-index: 100;     }      header h1 {       font-size: 1.8rem;       letter-spacing: 2px;       text-transform: uppercase;       color: #ff007f;       text-shadow: 0 0 10px rgba(255, 0, 127, 0.7);     }      nav a {       color: #ffffff;       text-decoration: none;       margin-left: 20px;       font-weight: bold;       transition: color 0.3s;     }      nav a:hover {       color: #00f0ff;     }      /* Banner Principal */     .hero {       text-align: center;       padding: 90px 20px;       background: radial-gradient(circle at center, #320854 0%, #0d0216 80%);     }      .hero h2 {       font-size: 3rem;       margin-bottom: 15px;       text-transform: uppercase;       background: linear-gradient(90deg, #ff007f, #00f0ff);       -webkit-background-clip: text;       -webkit-text-fill-color: transparent;     }      .hero p {       font-size: 1.2rem;       max-width: 650px;       margin: 0 auto 30px;       color: #dcd0e8;     }      .btn {       display: inline-block;       padding: 14px 32px;       background: #ff007f;       color: #fff;       text-decoration: none;       font-weight: bold;       border-radius: 30px;       text-transform: uppercase;       box-shadow: 0 0 15px rgba(255, 0, 127, 0.6);       transition: transform 0.2s, background 0.3s;     }      .btn:hover {       background: #d6006b;       transform: scale(1.05);     }      /* Seções Gerais */     section {       padding: 60px 5%;       max-width: 1100px;       margin: 0 auto;     }      section h3 {       font-size: 2rem;       margin-bottom: 25px;       border-left: 5px solid #00f0ff;       padding-left: 15px;       text-transform: uppercase;     }      /* Cards de Músicas */     .grid-musicas {       display: grid;       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));       gap: 20px;     }      .card {       background: #1a062b;       padding: 25px;       border-radius: 12px;       border: 1px solid #3c1161;       transition: transform 0.3s, border-color 0.3s;     }      .card:hover {       transform: translateY(-5px);       border-color: #ff007f;     }      .card h4 {       color: #00f0ff;       font-size: 1.3rem;       margin-bottom: 10px;     }      .card p {       font-size: 0.95rem;       color: #ccc;     }      /* Agenda de Shows */     .agenda-item {       display: flex;       justify-content: space-between;       align-items: center;       background: #1a062b;       padding: 18px 25px;       margin-bottom: 15px;       border-radius: 8px;       border-left: 4px solid #ff007f;       flex-wrap: wrap;       gap: 10px;     }      .agenda-data {       font-weight: bold;       color: #00f0ff;       font-size: 1.1rem;     }      /* Rodapé */     footer {       text-align: center;       padding: 35px 20px;       background: #08010e;       border-top: 1px solid #2a0845;       margin-top: 40px;       color: #9b8ca8;     }      .redes a {       color: #00f0ff;       text-decoration: none;       margin: 0 12px;       font-weight: bold;     }   </style> </head> <body>    <header>     <h1>Manu Bahtidão</h1>     <nav>       <a href=\"#sobre\">Sobre</a>       <a href=\"#sucessos\">Sucessos</a>       <a href=\"#agenda\">Agenda</a>       <a href=\"#contato\">Contato</a>     </nav>   </header>    <div class=\"hero\">     <h2>O Fenômeno do Tecnomelody</h2>     <p>Do Pará para todo o Brasil: batidas envolventes, energia de paredão e os maiores hits que conquistaram as paradas nacionais.</p>     <a href=\"#sucessos\" class=\"btn\">Ouvir Hits</a>   </div>    <section id=\"sobre\">     <h3>Sobre a Artista</h3>     <p>       Emanuella Tenório Rocha, conhecida nacionalmente como <strong>Manu Bahtidão</strong>, é cantora e compositora. Nascida em Alagoas e consagrada no Pará, tornou-se um dos maiores nomes do tecnomelody e do forró eletrônico, levando o ritmo do Norte para o topo das plataformas digitais e grandes palcos pelo país.     </p>   </section>    <section id=\"sucessos\">     <h3>Principais Sucessos</h3>     <div class=\"grid-musicas\">       <div class=\"card\">         <h4>Daqui Pra Sempre</h4>         <p>Feat. Simone Mendes — Um dos maiores fenômenos do streaming nacional e presença constante nos paredões.</p>       </div>       <div class=\"card\">         <h4>Torre Eiffel</h4>         <p>Feat. Guilherme & Benuto — Marco histórico ao colocar o tecnomelody no topo das paradas do Brasil.</p>       </div>       <div class=\"card\">         <h4>Abismo</h4>         <p>Feat. Mari Fernandez — Sucesso estrondoso nas plataformas digitais e shows por todo o país.</p>       </div>       <div class=\"card\">         <h4>Quem Perde É Quem Trai</h4>         <p>Hit viral nas redes sociais com a batida característica da Banda Batidão.</p>       </div>     </div>   </section>    <section id=\"agenda\">     <h3>Próximos Shows</h3>     <div class=\"agenda-item\">       <span class=\"agenda-data\">SEX • 12 DEZ</span>       <span><strong>Belém - PA</strong> • Arena Mangueirão</span>       <a href=\"#contato\" class=\"btn\" style=\"padding: 8px 18px; font-size: 0.85rem;\">Ingressos</a>     </div>     <div class=\"agenda-item\">       <span class=\"agenda-data\">SÁB • 20 DEZ</span>       <span><strong>Manaus - AM</strong> • Gravação Especial Paredão da Bahtidão</span>       <a href=\"#contato\" class=\"btn\" style=\"padding: 8px 18px; font-size: 0.85rem;\">Ingressos</a>     </div>     <div class=\"agenda-item\">       <span class=\"agenda-data\">SEX • 27 DEZ</span>       <span><strong>Goiânia - GO</strong> • Festival de Verão</span>       <a href=\"#contato\" class=\"btn\" style=\"padding: 8px 18px; font-size: 0.85rem;\">Ingressos</a>     </div>   </section>    <footer id=\"contato\">     <p>Acompanhe a Manu Bahtidão nas redes oficiais:</p>     <div class=\"redes\" style=\"margin: 15px 0;\">       <a href=\"https://www.instagram.com/manuoficial/\" target=\"_blank\">Instagram</a>       <a href=\"https://www.youtube.com/channel/UCTa_X-4mmje4Tk0lig9t4Mw\" target=\"_blank\">YouTube</a>       <a href=\"https://linktr.ee/Manubatidao\" target=\"_blank\">Linktree Oficial</a>     </div>     <p style=\"font-size: 0.85rem;\">Página demonstrativa desenvolvida em HTML5 & CSS3.</p>   </footer>  </body> </html>"
-    }
+      "main_html": "
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cofre de Senhas</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#f1f5f9;color:#172554;
+ font-family:Arial,sans-serif;padding:25px;
+}
+.container{max-width:650px;margin:30px auto}
+header{text-align:center;margin-bottom:25px}
+header h1{font-size:28px}
+header p{color:#64748b}
+.card{
+ background:white;padding:22px;border-radius:16px;
+ box-shadow:0 5px 25px #0000000c;margin-bottom:18px;
+}
+input{
+ width:100%;padding:13px;margin:7px 0;
+ border:1px solid #cbd5e1;border-radius:9px;
+ font-size:15px;outline:none;
+}
+input:focus{border-color:#2563eb}
+button{
+ border:0;padding:12px 16px;border-radius:9px;
+ background:#2563eb;color:white;cursor:pointer;
+ font-weight:bold;
+}
+button:hover{background:#1d4ed8}
+.secondary{background:#e2e8f0;color:#172554}
+.danger{background:#fee2e2;color:#b91c1c}
+.entry{
+ border:1px solid #e2e8f0;padding:15px;
+ border-radius:12px;margin-top:12px;
+}
+.entry strong{font-size:17px}
+.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+.small{font-size:12px;color:#64748b}
+.hidden{display:none}
+#status{color:#2563eb;font-size:13px}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+ <h1>🔐 Meu Cofre</h1>
+ <p>Suas senhas protegidas em um só lugar</p>
+</header>
+
+<section class="card" id="login">
+ <h2>🔒 Acessar cofre</h2>
+ <p class="small">Crie uma senha mestra ou digite sua senha para desbloquear.</p>
+ <input id="master" type="password" placeholder="Senha mestra">
+ <button onclick="access()">Desbloquear / Criar cofre</button>
+ <p id="status"></p>
+</section>
+
+<main id="app" class="hidden">
+ <section class="card">
+  <h2>Adicionar senha</h2>
+  <input id="site" placeholder="Nome do site ou aplicativo">
+  <input id="username" placeholder="Usuário ou e-mail">
+  <input id="password" type="password" placeholder="Senha">
+  <button onclick="add()">+ Salvar senha</button>
+ </section>
+
+ <section class="card">
+  <h2>Minhas senhas</h2>
+  <input id="search" placeholder="🔎 Pesquisar..." oninput="render()">
+  <div id="entries"></div>
+ </section>
+
+ <section class="card">
+  <button class="secondary" onclick="lock()">🔒 Bloquear cofre</button>
+  <p class="small">Seus dados ficam criptografados neste navegador.</p>
+ </section>
+</main>
+</div>
+
+<script>
+const STORAGE = "meu_cofre_criptografado_v1";
+let key = null;
+let entries = [];
+
+const encoder = new TextEncoder();
+const decoder = new TextDecoder();
+
+function random(n){
+ return crypto.getRandomValues(new Uint8Array(n));
+}
+
+async function derive(password,salt){
+ const material = await crypto.subtle.importKey(
+  "raw",encoder.encode(password),"PBKDF2",false,["deriveKey"]
+ );
+ return crypto.subtle.deriveKey(
+  {name:"PBKDF2",salt,iterations:310000,hash:"SHA-256"},
+  material,{name:"AES-GCM",length:256},false,
+  ["encrypt","decrypt"]
+ );
+}
+
+async function encrypt(){
+ const iv=random(12);
+ const data=await crypto.subtle.encrypt(
+  {name:"AES-GCM",iv},key,
+  encoder.encode(JSON.stringify(entries))
+ );
+ return {
+  iv:Array.from(iv),
+  data:Array.from(new Uint8Array(data))
+ };
+}
+
+async function save(){
+ const encrypted=await encrypt();
+ const old=JSON.parse(localStorage.getItem(STORAGE));
+ localStorage.setItem(STORAGE,JSON.stringify({
+  salt:old.salt,
+  ...encrypted
+ }));
+}
+
+async function access(){
+ const password=document.getElementById("master").value;
+ const status=document.getElementById("status");
+ if(password.length<10){
+  status.textContent="Use uma senha mestra com pelo menos 10 caracteres.";
+  return;
+ }
+
+ try{
+  let vault=localStorage.getItem(STORAGE);
+  if(!vault){
+   const salt=random(16);
+   key=await derive(password,salt);
+   entries=[];
+   const encrypted=await encrypt();
+   localStorage.setItem(STORAGE,JSON.stringify({
+    salt:Array.from(salt),...encrypted
+   }));
+  }else{
+   vault=JSON.parse(vault);
+   key=await derive(password,new Uint8Array(vault.salt));
+   const decrypted=await crypto.subtle.decrypt(
+    {name:"AES-GCM",iv:new Uint8Array(vault.iv)},
+    key,new Uint8Array(vault.data)
+   );
+   entries=JSON.parse(decoder.decode(decrypted));
+  }
+  document.getElementById("login").classList.add("hidden");
+  document.getElementById("app").classList.remove("hidden");
+  document.getElementById("master").value="";
+  render();
+ }catch(e){
+  key=null;
+  status.textContent="Senha incorreta ou cofre inválido.";
+ }
+}
+
+async function add(){
+ const site=document.getElementById("site").value.trim();
+ const username=document.getElementById("username").value.trim();
+ const password=document.getElementById("password").value;
+ if(!site||!password){
+  alert("Informe o site e a senha.");
+  return;
+ }
+ entries.push({
+  id:crypto.randomUUID(),site,username,password
+ });
+ await save();
+ ["site","username","password"].forEach(id=>
+  document.getElementById(id).value=""
+ );
+ render();
+}
+
+function render(){
+ const list=document.getElementById("entries");
+ const term=document.getElementById("search").value.toLowerCase();
+ list.replaceChildren();
+
+ entries.filter(e=>e.site.toLowerCase().includes(term)||
+  e.username.toLowerCase().includes(term)).forEach(e=>{
+  const div=document.createElement("div");
+  div.className="entry";
+
+  const title=document.createElement("strong");
+  title.textContent="🌐 "+e.site;
+  const user=document.createElement("p");
+  user.textContent=e.username||"Sem usuário";
+  const secret=document.createElement("input");
+  secret.type="password";
+  secret.readOnly=true;
+  secret.value=e.password;
+
+  const actions=document.createElement("div");
+  actions.className="actions";
+
+  const reveal=document.createElement("button");
+  reveal.className="secondary";
+  reveal.textContent="Mostrar";
+  reveal.onclick=()=>{
+   secret.type=secret.type==="password"?"text":"password";
+   reveal.textContent=secret.type==="password"?"Mostrar":"Ocultar";
+  };
+
+  const copy=document.createElement("button");
+  copy.textContent="Copiar";
+  copy.onclick=async()=>{
+   try{
+    await navigator.clipboard.writeText(e.password);
+    copy.textContent="Copiado!";
+    setTimeout(()=>copy.textContent="Copiar",1500);
+   }catch{alert("Não foi possível copiar.");}
+  };
+
+  const remove=document.createElement("button");
+  remove.className="danger";
+  remove.textContent="Excluir";
+  remove.onclick=async()=>{
+   if(confirm("Excluir esta senha?")){
+    entries=entries.filter(x=>x.id!==e.id);
+    await save();
+    render();
+   }
+  };
+
+  actions.append(reveal,copy,remove);
+  div.append(title,user,secret,actions);
+  list.append(div);
+ });
+
+ if(!list.children.length){
+  const empty=document.createElement("p");
+  empty.className="small";
+  empty.textContent="Nenhuma senha encontrada.";
+  list.append(empty);
+ }
+}
+
+function lock(){
+ key=null;
+ entries=[];
+ document.getElementById("app").classList.add("hidden");
+ document.getElementById("login").classList.remove("hidden");
+ document.getElementById("entries").replaceChildren();
+ document.getElementById("status").textContent="Cofre bloqueado.";
+}
+</script>
+</body>
+</html>
+" }
   ]
 ]
