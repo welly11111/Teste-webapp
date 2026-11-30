@@ -7,9 +7,7 @@
     }
   ],
   [
-    {
-      "main_html": "
-<!DOCTYPE html>
+    {"main_html": "<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
@@ -264,7 +262,6 @@ function lock(){
 }
 </script>
 </body>
-</html>
-" }
+</html>"}
   ]
 ]
