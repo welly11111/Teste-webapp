@@ -1,0 +1,5 @@
+{
+  "1001": { "type": "text", "value": "Olá! Este é um texto de exemplo." },
+  "1002": { "type": "link", "value": "https://example.com" },
+  "1003": { "type": "download", "value": "sample.txt", "name": "exemplo.txt" }
+}
